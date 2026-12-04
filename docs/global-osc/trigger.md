@@ -29,9 +29,9 @@ The output and slot lists of the two step actions are built with *Add*, *Remove 
 
 *Cue: step through outputs* advances the cue along the outputs listed, and clears it after the last one. Cue is a single control-room assignment, so advancing releases the previous output on its own.
 
-*Load snapshot* has an optional *Guard*: while the loaded snapshot has unsaved changes, every guarded snapshot key shows a small orange mark, the first press arms the key instead of loading, and a second press within 2.5 s loads and discards the changes.
+*Load snapshot* has an optional *Guard*: while the loaded snapshot has unsaved changes, every guarded snapshot key shows a small orange mark, the first press arms the key instead of loading (a blinking amber "PRESS AGAIN" face with a 5 s countdown), and a second press within 5 s loads and discards the changes.
 
-*Save snapshot* writes the current mix into the slot; TotalMix confirms by reporting that snapshot as loaded again. With *Guard* ticked the key lights only while that snapshot is loaded and has been changed since, a press on anything else does nothing, and a valid press arms the key and asks for a second one within 2.5 s. Without the guard every press overwrites the slot.
+*Save snapshot* writes the current mix into the slot; TotalMix confirms by reporting that snapshot as loaded again. With *Guard* ticked the key lights only while that snapshot is loaded and has been changed since, a press on anything else does nothing, and a valid press arms the key (a blinking amber "PRESS AGAIN" face with a 5 s countdown) and asks for a second one within 5 s. Without the guard every press overwrites the slot.
 
 *Recall volume* shows the level it recalls to on its face, so you know before you press.
 

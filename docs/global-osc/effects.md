@@ -37,13 +37,41 @@ The step per detent or press is set in the parameter's own unit, one slider per 
 | Whole numbers (ms, %) | Units per step | 1 |
 | Coarse (release) | Units per step | 10 |
 
-Frequencies are clamped to 20 Hz and 20 kHz, list parameters stop at the ends of their list, and everything else is clamped by TotalMix.
+Frequencies are clamped to 20 Hz and 20 kHz, the low cut to TotalMix's 500 Hz, list parameters stop at the ends of their list, and everything else is clamped by TotalMix.
 
 ## Press and touch
 
 By default a press switches the parameter's section on or off (EQ, low cut, dynamics, Auto Level, Room EQ, reverb, echo; FX send and return switch the reverb), and touch parks the value at its neutral and brings it back. Neutral is 0 dB for dB parameters (the expander threshold and Auto Level headroom, whose ranges exclude 0 dB, go to the bottom of theirs), the first entry of a list, and for Room EQ the values its panel opens on; frequencies and unitless values have none, so their touch defaults to the section switch. Both are reassignable, see [Dials and gestures](../dials-and-gestures.md).
 
 Parameters with no section (width, crossfeed, reference level, DURec track and the three Control Room levels) have no enable to switch: a press parks them at neutral and a second press restores. Neutral is "Off" for crossfeed and the DURec track, the first entry for reference level, and 0 dB for the Control Room levels. Width has none, so its press does nothing unless another gesture is assigned.
+
+## Parameter stepping
+
+*Next parameter*, under *On press* or *On touch* on a dial, turns one dial into several: each use moves it to the next parameter on the same channel, and the last one returns to its own. The knob's caption always names the parameter the dial is on, and turning, the section switch and the neutral gesture act on that parameter. It is off unless one of the two gestures is set to it.
+
+With nothing listed under *Advanced: parameter stepping*, the dial steps through the unit its own parameter belongs to:
+
+| Dial's own parameter | Steps through |
+|---|---|
+| An EQ or Room EQ band | That band's gain, frequency and Q, then its filter type on the bands that have one (EQ 1 and 3, Room EQ 1, 8 and 9) |
+| Low cut | Frequency and slope |
+| Compressor | Threshold, ratio and make-up gain |
+| Expander | Threshold and ratio |
+| Attack, release | Attack and release |
+| Auto Level | Max gain, headroom and rise time |
+| Room EQ volume correction, delay | Both |
+| Reverb | Type and volume · pre-delay, low cut and high cut · room scale, smoothness and width · time and high damp · attack, hold and release |
+| Echo | Type and volume · delay, feedback, high cut and width |
+| Control Room levels | Dim, recall volume and external input gain |
+| FX send, FX return, width, crossfeed, reference level | Those of the five that exist on the dial's bus |
+
+The DURec track steps only through a list.
+
+*Advanced: parameter stepping* replaces that sequence with your own: pick a parameter, *Add*, and repeat. The dial steps through them in that order after its own. The list offers what the dial can address without further settings: channel parameters that exist on its bus, or the other parameters of the reverb, the echo or the control room. Sections can be mixed, for example an EQ gain, the compressor threshold and the low cut on one dial. Room EQ is addressed per side of a stereo output, so it steps among Room EQ parameters only.
+
+While *Next parameter* is assigned, the settings show one step slider per unit in the sequence, so gain, frequency and Q each keep their own step. A make-up rule set on the compressor's threshold or ratio stays in force on whichever of the two the dial is on.
+
+The step is not saved: a page change, an edit or a restart returns the dial to its own parameter. With a [channel group](../dials-and-gestures.md) the dial keeps its parameter while the channel changes, so four dials can hold the low cut and three EQ bands for every channel in the group.
 
 ## On the key or display
 

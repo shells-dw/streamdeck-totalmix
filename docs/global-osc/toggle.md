@@ -36,7 +36,7 @@ Mute, solo and PFL keys take TotalMix's own M/S button look: the letter and a th
 
 ## Confirm with a second press
 
-Ticked, the first press arms the key and captions it; a second press within 2.5 s writes. Left unconfirmed, nothing is written. Meant for phantom power.
+Ticked, the first press arms the key: it turns into a blinking amber "PRESS AGAIN" face with a bar and seconds counting down. A second press within 5 s writes. Left unconfirmed, the key returns to normal after 5 s and nothing is written. Meant for phantom power.
 
 ## Press: toggle, switch on, switch off
 

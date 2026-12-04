@@ -2,7 +2,7 @@
 
 # Display (TotalMix 2.1+)
 
-Read-only status over Global OSC, on a key or a dial. Nothing is written; a press or dial push asks TotalMix for a full refresh, or clears a latched alarm.
+Status over Global OSC, on a key or a dial. By default nothing is written; a press or dial push asks TotalMix for a full refresh, or clears a latched alarm. A dial showing the EQ or the dynamics can also [edit them](#editing-from-a-dial).
 
 ![Display panels](../images/v5_display.png)
 
@@ -38,6 +38,22 @@ Attack and release are not drawn on the curve; they appear in the values view.
 The gain-reduction bar on the level view and on the Volume strips is TotalMix's own presentation: a blue bar beside the meter, growing down from the 0 dB mark by the compressor's reduction, on the fader curve so 6 dB of reduction reaches the 6 mark. The expander's attenuation continues the bar in green below the blue part. A dark track marks the bar's span whenever the dynamics section is on, so a resting bar reads as "no reduction" rather than "not drawn". Auto Level's gain, which TotalMix draws above the mark, is not shown, because nothing in the protocol carries it.
 
 The gain-reduction needle shows the compressor's reduction on a logarithmic 0 to 20 dB scale like a VU-type GR meter, with an EXP lamp that lights green while the expander is working.
+
+### Editing from a dial
+
+*Turn to edit*, on a Stream Deck+ dial showing the EQ curve or one of the three dynamics views, makes the dial an editor for the section it shows. It is off by default, and a dial without it stays display-only.
+
+| | EQ curve | Dynamics views |
+|---|---|---|
+| Turn | Changes the selected parameter | Changes the selected parameter |
+| Press | Next parameter of the band: gain, frequency, Q, then the filter type on bands 1 and 3 (low cut: frequency, slope) | Next parameter of the section |
+| Touch | Next band: 1, 2, 3, low cut | Next section: compressor (threshold, ratio, make-up gain), expander (threshold, ratio), envelope (attack, release) |
+
+The header names the selected parameter and its value in place of the EQ or ON state, in the band's colour on the EQ curve, and a dot on the curve marks the band being edited. The parameter is greyed while its section (EQ, low cut or dynamics) is switched off. Switching a section on or off stays with a Toggle key or an FX & Dynamics dial.
+
+Gains and thresholds move 1 dB per detent, Q and ratios 0.1, attack 1 ms, release 10 ms, and lists one entry. Frequencies move a semitone per detent, so a turn travels the same distance anywhere on the curve. Values stop at the ends of their range; the low cut stops at 500 Hz.
+
+The selection is not saved: a page change, an edit or a restart starts again at band 1's gain, or the compressor threshold. Playback channels have no EQ or dynamics, so the option does nothing there. With editing on, press and touch no longer request a refresh.
 
 ### Accuracy of the reduction readings
 

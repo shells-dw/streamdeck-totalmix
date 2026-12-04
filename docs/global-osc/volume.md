@@ -80,6 +80,8 @@ Channels are chosen by name. The list shows what TotalMix calls them ("5 · Anal
 
 See [Dials and gestures](../dials-and-gestures.md). Defaults here: press mutes (Main Out and Speaker B: fader to −∞; a submix send: solo), touch parks the fader at −∞ (Main Out and Speaker B: dim; pan and balance: centre).
 
+*Alt function* lets one dial carry a second target: a channel's level, input gain and pan, a submix send's level and pan, or a control-room output's level and balance. See [Dials and gestures](../dials-and-gestures.md#alt-function-and-next-parameter).
+
 Global OSC has no cue in its channel section, so *Cue* is not offered. A mix node has no mute of its own, so its press defaults to solo. Solo on an input or playback strip is the solo of its node into the strip's submix, which is where the protocol carries it; an output has no solo.
 
 *Dim* lowers this fader by its own amount and restores it on the next press, separately from the control room's Dim; *Set a value* can go back to the previous level on its second press. See [Dials and gestures](../dials-and-gestures.md#keys-instead-of-dials).
