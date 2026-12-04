@@ -50,16 +50,26 @@ A Stream Deck+ dial has three inputs: turn it, press it, tap the touch strip abo
 
 Either can be reassigned. The menu is grouped by what the choice acts on and only offers what the target supports:
 
-- *This dial*: mute, solo, cue (classic only), phantom power, set to −∞, set to 0 dB, set the value below, centre the pan, bypass the effect, back to neutral, to neutral and back. Global OSC adds dim this fader, next and previous channel, show the submix, fader group on/off and alt function (Volume).
+- *This dial*: mute, solo, cue (classic only), phantom power, set to −∞, set to 0 dB, set the value below, centre the pan, bypass the effect, back to neutral, to neutral and back. Global OSC adds dim this fader, next and previous channel, show the submix, fader group on/off, alt function (Volume) and next parameter (FX & Dynamics).
 - *Control room*: dim, mono, talkback, speaker B, mute Main Out, external input, mute FX return, recall main volume. These are global switches, so any dial can carry one.
 - *Global*: mute all, solo all.
 - *Nothing*.
 
 Mute Main Out is the one control-room gesture that is not a plain switch. TotalMix has no control-room mute of its own, so this writes the real output mute of every assigned monitor output. Dim and Recall move the Main Out fader, so a fader-based mute shares that control with them; this one does not.
 
-### Alt function
+### Alt function and next parameter
 
-*Alt function* (Global OSC Volume, on a Channel fader, Input gain or Pan dial) swaps the dial to a second target (Channel level, Input gain or Pan) on the same channel; the same gesture swaps back. Choose the target under *Alt function* below the gestures. The alternate behaves as the dedicated button would; a gain or pan alternate is named in the knob's caption. Not saved: a page change, an edit or a restart returns the dial to its own target.
+*Alt function* (Global OSC Volume) swaps the dial to a second target on the same channel; the same gesture swaps back. Choose the target under *Alt function* below the gestures:
+
+| Dial's own target | Alternate |
+|---|---|
+| Channel fader, Input gain, Pan (channel) | Either of the other two; input gain on hardware inputs only |
+| Submix send | The send's pan, and the reverse |
+| Main Out, Speaker B, Phones, monitor path | The output's balance, and the reverse |
+
+On a channel, *Then* adds a second alternate, so the gesture steps level → gain → pan and back to the dial's own target. The alternate behaves as the dedicated button would, including its own press and touch defaults where the stored gesture does not apply to it; a gain, pan or balance alternate is named in the knob's caption. Not saved: a page change, an edit or a restart returns the dial to its own target. With *None* chosen the gesture does nothing on a channel, and on the other targets the dial keeps its default press or touch.
+
+*Next parameter* (Global OSC FX & Dynamics) is the same idea for effect parameters: each use moves the dial to the next parameter on the same channel, and the last one returns to its own. See [parameter stepping](global-osc/effects.md#parameter-stepping).
 
 ### Fader to −∞
 

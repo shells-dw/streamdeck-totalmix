@@ -2,6 +2,21 @@
 
 # Changelog
 
+## [5.8.0] - 2026-12-03
+
+### Added
+- Next parameter (Stream Deck+, TotalMix 2.1+): one FX & Dynamics dial steps through a channel's parameters, such as an EQ band's gain, frequency, Q and filter type. You choose which ones.
+- Alt function on Volume dials: a second alternate, so one dial covers level, input gain and pan. Also on submix sends, Main Out, Speaker B, Phones and the monitor path.
+- Turn to edit on Display dials: change the EQ and dynamics curves from the dial that shows them.
+
+### Changed
+- Confirm with a second press: an armed key blinks "PRESS AGAIN" with a countdown, also in the icon look and on keys with a title. You have 5 seconds instead of 2.5.
+- Docs: corrected the pan range, the group numbers and how fader groups behave, and listed every Hold option.
+
+### Fixed
+- Low cut could show a frequency above TotalMix's 500 Hz limit.
+- Some keys kept their TotalMix artwork after switching to the icon look.
+
 ## [5.7.0] - 2026-11-16
 
 ### Added
