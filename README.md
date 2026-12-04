@@ -10,7 +10,7 @@ Requires an RME interface running TotalMix FX.
 
 - **TotalMix look**: fader strips with meters, knobs and M/S/48V buttons in the mixer's colours
 - **Live feedback**: change something in TotalMix and the deck follows
-- **Stream Deck+ dials**: turn for levels, press and touch for mute, solo, dim and more
+- **Stream Deck+ dials**: turn for levels, press and touch for mute, solo, dim and more; one dial can step through an EQ band's gain, frequency and Q, or edit the EQ curve it shows
 - **Volume keys** for decks without dials
 - **Channels by name**, with TotalMix's channel colours
 - **Snapshots, DURec, talkback, dim and the control room**
