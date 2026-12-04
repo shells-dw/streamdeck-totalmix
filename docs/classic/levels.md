@@ -12,7 +12,7 @@ Levels, pan, preamp gain and effect parameters over classic OSC (TotalMix FX 1.9
 | Volume (strip in current bank) | A fader by its position in the bank TotalMix currently shows | Channel, Bus, Pin bank start |
 | Volume (channel) | A channel's fader, selected on page 2 | Channel, Bus, Pin bank start |
 | Input gain (preamp) | Preamp gain, inputs only; stereo pairs linked | Channel, Pin bank start, Device |
-| Pan (channel) / Pan (strip in current bank) | Balance, `L50 / C / R50` | as above |
+| Pan (channel) / Pan (strip in current bank) | Balance, from `L100` through `C` to `R100` | as above |
 | Per channel | FX send (inputs, playbacks), FX return (outputs), Input gain right side (inputs; Device), DURec track | Channel, Bus, Pin bank start |
 | EQ | Band 1 type, gain, frequency, Q · Band 2 gain, frequency, Q · Band 3 type, gain, frequency, Q · Low cut frequency and slope | Channel, Bus, Pin bank start |
 | Dynamics | Compressor threshold, ratio, attack, release, make-up gain; expander threshold, ratio | Channel, Bus, Pin bank start |

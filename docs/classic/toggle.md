@@ -11,9 +11,9 @@ On/off switches over classic OSC. Key only. State is mirrored from TotalMix wher
 | Main / Control Room | Dim, Mono, Mute FX return, Speaker B, Talkback, External input, Recall volume | none |
 | Global | Mute enable, Solo enable, Trim mode | none |
 | Strip in current bank | Mute, Solo / PFL, Phantom power, Cue | Channel, Bus, Pin bank start |
-| Channel (the selected channel) | Mute, Solo / PFL, Phantom power, EQ enable, Low cut, Dynamics, Auto Level, Stereo / mono, Phase invert (left / mono), Phase invert (right), Instrument, Pad, M/S processing, AutoSet gain, Loopback, Include in talkback, Exclude from trim, Record enable (DURec) | none |
+| Channel (the selected channel) | Mute, Solo / PFL, Phantom power, EQ enable, Low cut, Dynamics, Auto Level, Stereo / mono, Phase invert (left / mono), Phase invert (right), Instrument, Pad, M/S processing, AutoSet gain, Loopback, Include in talkback, Exclude from trim, Record enable (DURec) | Channel, Bus, Pin bank start |
 | DURec transport | Record, Play / pause, Stop | none |
-| Groups and snapshots | Mute group, Solo group, Fader group, Snapshot | Number 1 to 8 |
+| Groups and snapshots | Mute group, Solo group, Fader group, Snapshot | Number: 1 to 4 for a group, 1 to 8 for a snapshot |
 | Effects | Reverb, Echo, Room EQ (outputs) | Channel for Room EQ |
 
 Notes:
@@ -24,7 +24,7 @@ Notes:
 
 ## Confirm with a second press
 
-Ticked, the first press arms the key and captions it; a second press within a couple of seconds writes. Left unconfirmed, nothing is written.
+Ticked, the first press arms the key: it turns into a blinking amber "PRESS AGAIN" face with a bar and seconds counting down. A second press within 5 s writes. Left unconfirmed, the key returns to normal after 5 s and nothing is written.
 
 ## Hold (momentary)
 
